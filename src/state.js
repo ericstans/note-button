@@ -32,7 +32,7 @@ export function getState() {
 export function setState(partial) {
   state = { ...state, ...partial };
   listeners.forEach(fn => fn(getState()));
-}
+} 
 
 export function subscribe(fn) {
   listeners.push(fn);
